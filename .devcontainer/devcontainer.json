@@ -1,0 +1,6 @@
+{
+  "name": "UpCheck",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:10.0",
+  "forwardPorts": [5000],
+  "customizations": { "vscode": { "extensions": ["ms-dotnettools.csdevkit"] } }
+}
